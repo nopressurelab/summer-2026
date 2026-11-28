@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-11-27T15:17:46Z",
+ "last_updated": "2026-11-28T14:22:12Z",
  "window_days": 90,
  "pruned": false,
  "since": "2025-01-27",
@@ -12,34 +12,34 @@
   "it",
   "pt"
  ],
- "total_articles": 8302,
- "total_omits_climate": 6748,
- "total_omits_political": 4331,
+ "total_articles": 8327,
+ "total_omits_climate": 6772,
+ "total_omits_political": 4345,
  "by_language": {
   "Portuguese": {
-   "total": 1996,
-   "omits_climate": 1681,
-   "omits_political": 893
+   "total": 2009,
+   "omits_climate": 1694,
+   "omits_political": 901
   },
   "French": {
-   "total": 2271,
-   "omits_climate": 1988,
-   "omits_political": 1521
+   "total": 2273,
+   "omits_climate": 1990,
+   "omits_political": 1522
   },
   "English": {
-   "total": 1089,
-   "omits_climate": 762,
-   "omits_political": 569
-  },
-  "German": {
-   "total": 655,
-   "omits_climate": 475,
-   "omits_political": 382
+   "total": 1091,
+   "omits_climate": 764,
+   "omits_political": 571
   },
   "Spanish": {
-   "total": 2045,
-   "omits_climate": 1648,
-   "omits_political": 847
+   "total": 2051,
+   "omits_climate": 1653,
+   "omits_political": 849
+  },
+  "German": {
+   "total": 657,
+   "omits_climate": 477,
+   "omits_political": 383
   },
   "Italian": {
    "total": 246,
@@ -48,19 +48,19 @@
   }
  },
  "by_topic": {
-  "floods": {
-   "total": 2100,
-   "omits_climate": 1657,
-   "omits_political": 1061
-  },
   "wildfire": {
-   "total": 5147,
-   "omits_climate": 4333,
-   "omits_political": 2494
+   "total": 5162,
+   "omits_climate": 4347,
+   "omits_political": 2503
+  },
+  "floods": {
+   "total": 2111,
+   "omits_climate": 1667,
+   "omits_political": 1067
   },
   "heatwave": {
-   "total": 1603,
-   "omits_climate": 1017,
+   "total": 1604,
+   "omits_climate": 1018,
    "omits_political": 1007
   },
   "excess_deaths": {
@@ -72,15 +72,15 @@
  "top_sources": [
   {
    "domain": "eldiario.es",
-   "total": 801,
-   "omits_climate": 631,
-   "omits_political": 226
+   "total": 805,
+   "omits_climate": 634,
+   "omits_political": 227
   },
   {
    "domain": "g1.globo.com",
-   "total": 601,
-   "omits_climate": 527,
-   "omits_political": 329
+   "total": 611,
+   "omits_climate": 537,
+   "omits_political": 335
   },
   {
    "domain": "leparisien.fr",
@@ -96,21 +96,21 @@
   },
   {
    "domain": "rtp.pt",
-   "total": 408,
-   "omits_climate": 372,
+   "total": 409,
+   "omits_climate": 373,
    "omits_political": 153
   },
   {
    "domain": "francetvinfo.fr",
-   "total": 448,
-   "omits_climate": 358,
-   "omits_political": 193
+   "total": 449,
+   "omits_climate": 359,
+   "omits_political": 194
   },
   {
    "domain": "20minutos.es",
-   "total": 355,
-   "omits_climate": 316,
-   "omits_political": 172
+   "total": 356,
+   "omits_climate": 317,
+   "omits_political": 173
   },
   {
    "domain": "oglobo.globo.com",
@@ -137,21 +137,21 @@
    "omits_political": 76
   },
   {
+   "domain": "theguardian.com",
+   "total": 379,
+   "omits_climate": 197,
+   "omits_political": 114
+  },
+  {
    "domain": "elpais.com",
    "total": 231,
    "omits_climate": 197,
    "omits_political": 163
   },
   {
-   "domain": "theguardian.com",
-   "total": 378,
-   "omits_climate": 196,
-   "omits_political": 113
-  },
-  {
    "domain": "20minutes.fr",
-   "total": 245,
-   "omits_climate": 192,
+   "total": 246,
+   "omits_climate": 193,
    "omits_political": 120
   },
   {
@@ -168,15 +168,15 @@
   },
   {
    "domain": "expresso.pt",
-   "total": 148,
-   "omits_climate": 146,
-   "omits_political": 124
+   "total": 149,
+   "omits_climate": 147,
+   "omits_political": 125
   },
   {
    "domain": "folha.uol.com.br",
-   "total": 243,
-   "omits_climate": 117,
-   "omits_political": 77
+   "total": 244,
+   "omits_climate": 118,
+   "omits_political": 78
   },
   {
    "domain": "faz.net",
@@ -192,9 +192,9 @@
   },
   {
    "domain": "derstandard.at",
-   "total": 125,
-   "omits_climate": 105,
-   "omits_political": 103
+   "total": 126,
+   "omits_climate": 106,
+   "omits_political": 104
   },
   {
    "domain": "abc.es",
