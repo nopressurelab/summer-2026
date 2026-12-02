@@ -1,5 +1,1965 @@
 [
  {
+  "id": "39d70f9572b8",
+  "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+  "title": "Powerful storm pummels southern California with extreme rainfall and flooding; at least one person presumed dead – live",
+  "domain": "theguardian.com",
+  "source_country": "",
+  "source_name": "The Guardian",
+  "language": "English",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T233816Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "flash floods",
+    "flood",
+    "flooding",
+    "floods",
+    "torrential rain"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "authorities"
+   ],
+   "excerpt": "…shed across the screen he was sharing with viewers, Swain said debris flows and flash floods were likely unfolding near University of California Los Angeles as the storm surged over the Sepulveda Pass towards Beverly Hills. The flooding in some parts of LA was already significantly more intense than was anticipated, ac…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "1712dc8572a6",
+  "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/01/mulher-morre-ao-cair-de-janela-durante-incendio-em-duque-de-caxias.ghtml",
+  "title": "Mulher morre ao cair de janela durante incêndio em Duque de Caxias",
+  "domain": "g1.globo.com",
+  "source_country": "",
+  "source_name": "G1 (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T233036Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "incêndio"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "Uma mulher de 48 anos morreu ao cair da janela durante um incêndio em Duque de Caxias, na Baixada Fluminense, nesta terça-feira (1º). Adicione o g1 como Fonte Preferida no Google Adicionar O caso ocorreu na Rua Nunes Alves, 75, no Centro. às 18h20. A vítima foi identificada como Léa Parrini. Uma outra mulher também tev…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "c18d2348d132",
+  "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/01/porto-alegre-rs-chuva-granizo-terca-feira.ghtml",
+  "title": "Chuva atinge Porto Alegre e granizo é registrado na Zona Norte; veja VÍDEO",
+  "domain": "g1.globo.com",
+  "source_country": "",
+  "source_name": "G1 (BR)",
+  "language": "Portuguese",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T232347Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "inundação",
+    "inundações"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "…ês residências apresentaram estragos causados pelo temporal. Em Uruguaiana, uma inundação afetou quatro pessoas, que ficaram desabrigadas. Já em Jaguarão, um vendaval provocou os maiores danos materiais contabilizados até o momento. Foram registradas dez quedas de árvores e vegetação, danos em cinco postes ou trechos d…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "27169c49789c",
+  "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+  "title": "One person missing and many others rescued as powerful storm hits southern California",
+  "domain": "theguardian.com",
+  "source_country": "",
+  "source_name": "The Guardian",
+  "language": "English",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T231325Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "flash flood",
+    "flash floods",
+    "flood",
+    "flooding",
+    "floods",
+    "wildfires"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "… Oak Ridge mobile home park in Sylmar. The NWS said on Tuesday morning that the flash flood warning had expanded to communities near the Santa Monica Mountains, including Santa Clarita, San Fernando and Calabasas. By early afternoon, more than 29,000 customers had lost power in California, about 18,000 of those are in…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "db96983f326c",
+  "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/01/incendio-atinge-terra-indigena-alto-turiacu-e-ameaca-animais-e-comunidades-no-ma.ghtml",
+  "title": "Incêndio atinge Terra Indígena Alto Turiaçu e ameaça animais e comunidades no MA",
+  "domain": "g1.globo.com",
+  "source_country": "",
+  "source_name": "G1 (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T231227Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndio",
+    "incêndio florestal",
+    "incêndios",
+    "incêndios florestais"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo",
+    "ministro"
+   ],
+   "excerpt": "Adicione o g1 como Fonte Preferida no Google Adicionar Um incêndio florestal atinge a Terra Indígena Alto Turiaçu, no Maranhão, e ameaça animais e comunidades indígenas que vivem no território. Segundo uma liderança do povo Ka’apor, o fogo começou há 11 dias, no município de Araguanã. Imagens registradas por indígenas…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "d2016e320a7c",
+  "url": "https://www.n-tv.de/panorama/Feuerwehr-rettet-Menschen-und-Hunde-vor-den-Fluten-id31600415.html",
+  "title": "Starkregen in Los Angeles: Feuerwehr rettet Menschen und Hunde vor den Fluten",
+  "domain": "n-tv.de",
+  "source_country": "",
+  "source_name": "n-tv",
+  "language": "German",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T230720Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": true,
+  "mentions_political_responsibility": true,
+  "omits_climate": false,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "Starkregen",
+    "Sturzfluten",
+    "Überschwemmungen"
+   ],
+   "climate_terms": [
+    "Klimawandel"
+   ],
+   "political_terms": [
+    "Behörden"
+   ],
+   "excerpt": "Starkregen in Los AngelesFeuerwehr rettet Menschen und Hunde vor den Fluten Der Wetterdienst NWS warnt vor einem schweren Unwetter in Südkalifornien: \"Die Auswirkungen werden heftig sein\". Und so kommt es dann auch. In Los Angeles stehen Straßen unter Wasser. Aus anderen Städten werden Sturzfluten und Schlammlawinen ge…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "650bbcdba13d",
+  "url": "https://oglobo.globo.com/mundo/noticia/2026/12/01/vaticano-condena-ataques-de-colonos-israelenses-a-templos-catolicos-na-cisjordania-extremamente-serio.ghtml",
+  "title": "Vaticano condena ataques de colonos israelenses a templos católicos na Cisjordânia: 'Extremamente sério'",
+  "domain": "oglobo.globo.com",
+  "source_country": "",
+  "source_name": "O Globo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T230716Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndio",
+    "incêndios"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "autoridades"
+   ],
+   "excerpt": "…sjordânia: 'Extremamente sério' Secretário de Estado da Santa Sé classificou os incêndios criminosos como parte de uma escalada de hostilidade contra a comunidade cristã na Terra Santa; dois templos e um mosteiro foram alvo de ações na terça-feira Por O Globo — Cidade do Vaticano Atualizado O Vaticano condenou nesta te…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "d7d8b8ebe62a",
+  "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/fundo-amazonia-destina-quase-r-94-milhoes-para-combate-a-incendios.shtml",
+  "title": "Fundo Amazônia destina quase R$ 94 milhões para combate a incêndios",
+  "domain": "folha.uol.com.br",
+  "source_country": "",
+  "source_name": "Folha de S.Paulo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T230200Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndio",
+    "incêndios",
+    "incêndios florestais"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo",
+    "ministro",
+    "presidente"
+   ],
+   "excerpt": "…lor de R$ 93,8 milhões do Fundo Amazônia será destinado à prevenção e combate a incêndios florestais em UCs (Unidades de Conservação) federais na amazônia. O anúncio do investimento ocorre em meio ao recorde de queimadas no bioma amazônico para novembro desde 2004. O anúncio foi feito nesta terça-feira (1º) na visita d…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "453e50c05769",
+  "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/fundo-amazonia-destina-quase-r-94-milhoes-para-combate-a-incendios.shtml",
+  "title": "Fundo Amazônia destina quase R$ 94 milhões para combate a incêndios",
+  "domain": "folha.uol.com.br",
+  "source_country": "",
+  "source_name": "Folha de S.Paulo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T230200Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndio",
+    "incêndios",
+    "incêndios florestais"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo",
+    "ministro",
+    "presidente"
+   ],
+   "excerpt": "…lor de R$ 93,8 milhões do Fundo Amazônia será destinado à prevenção e combate a incêndios florestais em UCs (Unidades de Conservação) federais na amazônia. O anúncio do investimento ocorre em meio ao recorde de queimadas no bioma amazônico para novembro desde 2004. O anúncio foi feito nesta terça-feira (1º) na visita d…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "f35f53570ba7",
+  "url": "https://www.lefigaro.fr/international/tempete-en-californie-les-rues-de-los-angeles-transformees-en-torrents-dangereux-20261201",
+  "title": "Tempête en Californie : les rues de Los Angeles transformées en torrents dangereux",
+  "domain": "lefigaro.fr",
+  "source_country": "",
+  "source_name": "Le Figaro",
+  "language": "French",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T225619Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "crues",
+    "incendies",
+    "inondation",
+    "inondations"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "…rnier. La tempête, qui a également provoqué de violentes rafales de vent et des crues soudaines, pourrait avoir des conséquences catastrophiques dans les zones urbaines et les terrains ravagés par les incendies, où la végétation brûlée ne ralentit plus les coulées de boue et de débris. «Il s’agit d’un phénomène que nou…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "c98d9901f084",
+  "url": "https://www.theguardian.com/us-news/gallery/2026/dec/01/california-storm-rain-flooding-pictures",
+  "title": "Powerful storm in California brings floods, water rescues and torrential rain – in pictures",
+  "domain": "theguardian.com",
+  "source_country": "",
+  "source_name": "The Guardian",
+  "language": "English",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T225119Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "flash floods",
+    "flooding",
+    "floods",
+    "torrential rain"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "…Angeles area had started gearing up the day before as it became clear dangerous flash floods were in the forecast. Workers from the Los Angeles department of public works spend the day preparing sandbags in Altadena.Photograph: Frederic J Brown/AFP/Getty Images The storm arrived in the early morning hours on Tuesday, f…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "12776f9f7243",
+  "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/01/chuva-destroi-ponte-centenaria-e-deixa-mais-de-3-mil-indigenas-com-acesso-bloqueado-em-ms.ghtml",
+  "title": "Chuva destrói ponte centenária e deixa mais de 3 mil indígenas com acesso bloqueado em MS",
+  "domain": "g1.globo.com",
+  "source_country": "",
+  "source_name": "G1 (BR)",
+  "language": "Portuguese",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T224702Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "enchente",
+    "enchentes"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "…assado por diversas manutenções, que se tornaram anuais devido à frequência das enchentes. Na última semana, a força da água já havia entortado a madeira e tirado a ponte do nível da estrada. O local chegou a receber reparos emergenciais, mas não resistiu à nova cheia. \"Durante esses 100 anos de uso da ponte, ela passo…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "353885451547",
+  "url": "https://www.clarin.com/mundo/record-incendios-amazonas-noviembre-registro-peor-cifra-decadas_0_xVqBsHJTaG.html",
+  "title": "Récord de incendios en el Amazonas: en noviembre se registró la peor cifra en dos décadas",
+  "domain": "clarin.com",
+  "source_country": "",
+  "source_name": "Clarín (AR)",
+  "language": "Spanish",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T223943Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incendio",
+    "incendios",
+    "incendios forestales"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "gobierno",
+    "ministro",
+    "autoridades"
+   ],
+   "excerpt": "La Amazonía brasileña vivió en noviembre una disparada récord de los incendios forestales, una crisis atribuida a criminales en medio de una sequía agravada por El Niño. El Instituto Nacional de Investigaciones Espaciales (INPE) contabilizó 21.638 focos de incendio durante el mes en la parte brasileña de la mayor selva…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "652131a53084",
+  "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/01/socorro-debaixo-dagua-enchente-atinge-200-casas-danifica-17-pontes-e-deixa-23-familias-desalojadas.ghtml",
+  "title": "Socorro debaixo d'água: enchente atinge 200 casas, danifica 17 pontes e deixa 23 famílias desalojadas",
+  "domain": "g1.globo.com",
+  "source_country": "",
+  "source_name": "G1 (BR)",
+  "language": "Portuguese",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T223720Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "enchente",
+    "enchentes",
+    "inundação"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo"
+   ],
+   "excerpt": "…s ainda contabilizam os estragos. Cerca de 200 residências foram afetadas pelas enchentes, 17 pontes danificadas e 23 famílias desalojadas. Ao todo, as enchentes atingiram 457 moradores da cidade. De acordo com as primeiras avaliações, pelo menos 12 bairros da zona rural sofreram impactos, além de diversas vias e bairr…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "b61fc12d21f3",
+  "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/01/adolescente-em-moto-morre-ao-bater-em-carro-no-interior-de-mg.ghtml",
+  "title": "Adolescente em moto morre ao bater em carro no interior de MG",
+  "domain": "g1.globo.com",
+  "source_country": "",
+  "source_name": "G1 (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T222831Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "incêndio"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "…e o atendimento da ocorrência, pois houve vazamento de combustível. Para evitar incêndio, explosão ou novos acidentes, os militares colocaram serragem no local. A Polícia Militar registrou a ocorrência. A Polícia Civil realizou perícia e investiga o caso para apurar as causas do acidente. LEIA TAMBÉM: Batida entre carr…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "061e203797a8",
+  "url": "https://veja.abril.com.br/brasil/fundo-amazonia-destina-verba-milionaria-para-combater-incendios-em-154-unidades-de-conservacao/",
+  "title": "Fundo Amazônia destina verba milionária para combater incêndios em 154 unidades de conservação",
+  "domain": "veja.abril.com.br",
+  "source_country": "",
+  "source_name": "Veja (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T221056Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "incêndios",
+    "incêndios florestais"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "Fundo Amazônia destina verba milionária para combater incêndios em 154 unidades de conservação Recursos somam R$ 93,8 milhões e serão executados pelo ICMBio ao longo de 30 meses, com maior fatia voltada a operações aéreas O Fundo Amazônia anunciou nesta terça-feira a destinação de 93,8 milhões de reais para fortalecer…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "2a2d61663ce5",
+  "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/l-amazonie-bresilienne-a-enregistre-en-novembre-son-plus-grand-nombre-d-incendies-depuis-vingt-ans_8310123.html#xtor=RSS-3-[lestitres]",
+  "title": "L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans",
+  "domain": "francetvinfo.fr",
+  "source_country": "",
+  "source_name": "France Info",
+  "language": "French",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T215339Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incendie",
+    "incendies"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "gouvernement",
+    "ministre",
+    "président",
+    "autorités"
+   ],
+   "excerpt": "L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans La région connaît une grave sécheresse liée au phénomène climatique El Niño, qui assèche la végétation et favorise la propagation des incendies. L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'ince…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "5c49097fe072",
+  "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/l-amazonie-bresilienne-a-enregistre-en-novembre-son-plus-grand-nombre-d-incendies-depuis-vingt-ans_8310123.html#xtor=RSS-3-%5Bmonde%5D",
+  "title": "L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans",
+  "domain": "francetvinfo.fr",
+  "source_country": "",
+  "source_name": "France Info",
+  "language": "French",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T215339Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incendie",
+    "incendies"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "gouvernement",
+    "ministre",
+    "président",
+    "autorités"
+   ],
+   "excerpt": "L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans La région connaît une grave sécheresse liée au phénomène climatique El Niño, qui assèche la végétation et favorise la propagation des incendies. L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'ince…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "1e14e295ca81",
+  "url": "https://www.washingtonpost.com/weather/2026/12/01/drenching-rains-lash-los-angeles-with-high-risk-flash-flooding/",
+  "title": "Rains batter Southern California, as flood risk remains high",
+  "domain": "washingtonpost.com",
+  "source_country": "",
+  "source_name": "The Washington Post",
+  "language": "English",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T214553Z",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "flood"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "The downpours are expected to continue for 12 to 18 hours, with widespread 3 to 5 inch totals likely and double that possible in the hills."
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "6d833eb5ce25",
+  "url": "https://www.rtp.pt/noticias/mundo/proximo-ano-deve-trazer-um-el-nino-mais-agressivo_v1782789",
+  "title": "Próximo ano deve trazer um El Niño mais agressivo",
+  "domain": "rtp.pt",
+  "source_country": "",
+  "source_name": "RTP (PT)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire",
+   "floods"
+  ],
+  "seendate": "20261201T211347Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": true,
+  "mentions_political_responsibility": false,
+  "omits_climate": false,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "incêndios",
+    "inundações"
+   ],
+   "climate_terms": [
+    "aquecimento global"
+   ],
+   "political_terms": [],
+   "excerpt": "…no possa atingir o seu pico em 2027, o que significa maior risco de inundações, incêndios e secas.…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "765831925ab2",
+  "url": "https://oglobo.globo.com/brasil/noticia/2026/12/01/dino-amplia-medidas-contra-incendios-florestais-e-cobra-uniao-e-dez-estados-sobre-punicoes-a-responsaveis.ghtml",
+  "title": "Dino amplia medidas contra incêndios florestais e cobra União e dez estados sobre punições a responsáveis",
+  "domain": "oglobo.globo.com",
+  "source_country": "",
+  "source_name": "O Globo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T205828Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndios",
+    "incêndios florestais"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo",
+    "ministro",
+    "autoridades",
+    "responsabilidade"
+   ],
+   "excerpt": "Dino amplia medidas contra incêndios florestais e cobra União e dez estados sobre punições a responsáveis Ministro do STF dá prazo de 15 dias úteis para apresentação de relatórios sobre desapropriações de imóveis, multas e ações de indenização O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de 15 d…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "8b02d6bbc4db",
+  "url": "https://www.20minutos.es/internacional/una-fuerte-tormenta-azota-sur-california-obliga-evacuar-zonas-afectadas-por-los-ultimos-incendios_7068427_0.html",
+  "title": "Una fuerte tormenta azota el sur de California y obliga a evacuar zonas afectadas por los últimos incendios",
+  "domain": "20minutos.es",
+  "source_country": "",
+  "source_name": "20minutos",
+  "language": "Spanish",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire",
+   "floods"
+  ],
+  "seendate": "20261201T205002Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "incendios",
+    "incendios forestales",
+    "inundaciones"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "…a azota el sur de California y obliga a evacuar zonas afectadas por los últimos incendios Basado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas. Elígenos como tu fuente preferida en Google. El temporal ha provocado cortes de electricidad, cancelaciones de vuelos y cier…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "d018148b12c4",
+  "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-tags-vandalisme-des-sites-chretiens-attaques-par-des-colons-israeliens-en-cisjordanie-occupee_8310003.html#xtor=RSS-3-%5Bmonde%5D",
+  "title": "Incendies, tags, vandalisme… Des sites chrétiens attaqués par des colons israéliens en Cisjordanie occupée",
+  "domain": "francetvinfo.fr",
+  "source_country": "",
+  "source_name": "France Info",
+  "language": "French",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T204043Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incendies"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "ministre",
+    "autorités"
+   ],
+   "excerpt": "Incendies, tags, vandalisme… Des sites chrétiens attaqués par des colons israéliens en Cisjordanie occupée Trois lieux de culte chrétiens ont été attaqués en une nuit en Cisjordanie occupée. Les autorités religieuses accusent des colons israéliens. Une église a été incendiée, avec des mots en hébreu inscrits sur ses mu…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "57511f9b195a",
+  "url": "https://www.clarin.com/mundo/guerra-ucrania-brutal-ataque-ruso-kiev-dejo-muertos-dano-residencia-embajador-britanico_0_jkXu6SqofN.html",
+  "title": "Guerra en Ucrania: un brutal ataque ruso en Kiev dejó cinco muertos y dañó la residencia del embajador británico",
+  "domain": "clarin.com",
+  "source_country": "",
+  "source_name": "Clarín (AR)",
+  "language": "Spanish",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T202812Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incendios"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "gobierno",
+    "ministro"
+   ],
+   "excerpt": "… encuentra un jardín de infancia. Los servicios de emergencia seguían sofocando incendios esta tarde. \"Rusia desesperada\", según la OTAN En un inusual discurso dirigido a \"Mister Putin\", el secretario general de la OTAN le advirtió que no puede ganarles porque son más fuertes que él, en la primera amenaza directa a Mos…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "5aa33e09c071",
+  "url": "https://oglobo.globo.com/brasil/meio-ambiente/noticia/2026/12/01/apos-decisao-de-dino-ministro-do-meio-ambiente-defende-atuacao-do-governo-contra-incendios-nao-chegamos-agora.ghtml",
+  "title": "Após decisão de Dino, ministro do Meio Ambiente defende atuação do governo contra incêndios: 'Não chegamos agora'",
+  "domain": "oglobo.globo.com",
+  "source_country": "",
+  "source_name": "O Globo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T202031Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndio",
+    "incêndios"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo",
+    "ministro",
+    "presidente"
+   ],
+   "excerpt": "…ós decisão de Dino, ministro do Meio Ambiente defende atuação do governo contra incêndios: 'Não chegamos agora' Em Santarém (PA), comitiva da gestão de Lula prometeu intensificar ações de combate e melhorar integração com estado do Pará e municípios O governo federal reagiu nesta terça-feira à decisão do ministro do Su…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "12af99f02595",
+  "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+  "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+  "domain": "bbc.co.uk",
+  "source_country": "",
+  "source_name": "BBC News",
+  "language": "English",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T200058Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "flooding",
+    "torrential rain"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "Watch: Storm brings torrential rain and flash flooding to southern California The powerful winter storm closing in on Southern California will bring a threat of flooding rainfall, gusty winds and scattered thunderstorms through Tuesday and overnight into Wednesday. The storm is a deep area of low pressure, with strong…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "57a0cc7bf2cd",
+  "url": "https://oglobo.globo.com/blogs/clima-extremo/post/2026/12/forte-tempestade-associada-ao-el-nino-atinge-los-angeles-prefeita-recomendou-trabalho-remoto.ghtml",
+  "title": "Forte tempestade associada ao El Niño atinge Los Angeles; prefeita recomendou trabalho remoto",
+  "domain": "oglobo.globo.com",
+  "source_country": "",
+  "source_name": "O Globo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire",
+   "floods"
+  ],
+  "seendate": "20261201T195727Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": true,
+  "mentions_political_responsibility": true,
+  "omits_climate": false,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "enchentes",
+    "incêndios",
+    "inundações"
+   ],
+   "climate_terms": [
+    "mudanças climáticas"
+   ],
+   "political_terms": [
+    "autoridades"
+   ],
+   "excerpt": "…ngeles; prefeita recomendou trabalho remoto NWS alertou para a possibilidade de enchentes, cortes de energia, queda de árvores e alagamento de estradas; bombeiros distribuíram sacos de areia nos quartéis em preparação para possíveis inundações Uma forte tempestade associada ao fenômeno climático El Niño atinge, nesta t…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "6f1228dd57ce",
+  "url": "https://www.n-tv.de/panorama/Suedkalifornien-bereitet-sich-auf-lebensbedrohliche-Sturzfluten-vor-id31599801.html",
+  "title": "Höchste Warnstufe ausgerufen: Südkalifornien bereitet sich auf lebensbedrohliche Sturzfluten vor",
+  "domain": "n-tv.de",
+  "source_country": "",
+  "source_name": "n-tv",
+  "language": "German",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T190000Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "Sturzfluten",
+    "Waldbränden",
+    "Überschwemmungen"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "Behörden"
+   ],
+   "excerpt": "Höchste Warnstufe ausgerufenSüdkalifornien bereitet sich auf lebensbedrohliche Sturzfluten vor Der Süden Kaliforniens um die Millionenmetropole Los Angeles wird von schwerem Regenfällen bedroht. Die Folge können Sturzfluten und Schlammlawinen sein, wie sie die Region selten erlebt. Da das Phänomen El Nino parallel auft…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "893268470b3e",
+  "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/01/el-nino-acende-alerta-para-dengue-no-brasil-1.ghtml",
+  "title": "El Niño acende alerta para dengue no Brasil",
+  "domain": "oglobo.globo.com",
+  "source_country": "",
+  "source_name": "O Globo (BR)",
+  "language": "Portuguese",
+  "topic": "heatwave",
+  "topics": [
+   "heatwave",
+   "floods"
+  ],
+  "seendate": "20261201T172446Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": true,
+  "mentions_political_responsibility": false,
+  "omits_climate": false,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "calor extremo",
+    "enchentes",
+    "inundação",
+    "ondas de calor"
+   ],
+   "climate_terms": [
+    "alterações climáticas"
+   ],
+   "political_terms": [],
+   "excerpt": "…tar o risco de doenças como leptospirose, hepatite A e doenças diarreicas. Já o calor extremo pode provocar desidratação e exaustão térmica, além de agravar problemas cardiovasculares, respiratórios e renais. Diante desse cenário, a preparação dos municípios precisa considerar não apenas o atendimento às ocorrências, m…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "6da7f1e5f6b7",
+  "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/dino-cobra-de-governo-federal-e-de-estados-balanco-de-punicoes-relacionadas-a-queimadas.shtml",
+  "title": "Dino cobra de governo federal e de estados balanço de punições a responsáveis por queimadas",
+  "domain": "folha.uol.com.br",
+  "source_country": "",
+  "source_name": "Folha de S.Paulo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T171000Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndio",
+    "incêndios",
+    "incêndios florestais"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo",
+    "ministro",
+    "presidente"
+   ],
+   "excerpt": "…e do governo federal a apresentação de balanços com punições a responsáveis por incêndios florestais. Ele deu um prazo de 15 dias para que os relatórios sejam apresentados. Entre os estados, Dino cita Acre, Amapá, Amazonas, Maranhão, Mato Grosso, Mato Grosso do Sul, Pará, Rondônia, Roraima e Tocantins. Ao cobrar das un…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "bb7738ca316b",
+  "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/dino-cobra-de-governo-federal-e-de-estados-balanco-de-punicoes-relacionadas-a-queimadas.shtml",
+  "title": "Dino cobra de governo federal e de estados balanço de punições a responsáveis por queimadas",
+  "domain": "folha.uol.com.br",
+  "source_country": "",
+  "source_name": "Folha de S.Paulo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T171000Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndio",
+    "incêndios",
+    "incêndios florestais"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo",
+    "ministro",
+    "presidente"
+   ],
+   "excerpt": "…e do governo federal a apresentação de balanços com punições a responsáveis por incêndios florestais. Ele deu um prazo de 15 dias para que os relatórios sejam apresentados. Entre os estados, Dino cita Acre, Amapá, Amazonas, Maranhão, Mato Grosso, Mato Grosso do Sul, Pará, Rondônia, Roraima e Tocantins. Ao cobrar das un…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "93e7c5653078",
+  "url": "https://www.liberation.fr/environnement/climat/tempete-en-californie-des-inondations-potentiellement-mortelles-redoutees-a-los-angeles-20261201_Q5DON3HSCJETTHZ64GV6CI3BNU/",
+  "title": "Tempête en Californie : des inondations «potentiellement mortelles» redoutées à Los Angeles",
+  "domain": "liberation.fr",
+  "source_country": "",
+  "source_name": "Libération",
+  "language": "French",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire",
+   "floods"
+  ],
+  "seendate": "20261201T170555Z",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "crues",
+    "incendies",
+    "inondations",
+    "pluies diluviennes"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "… un réveil sous des pluies diluviennes susceptibles de provoquer de dangereuses crues ce mardi 1er décembre. La «Cité des anges» a déjà été éprouvée par plusieurs tempêtes, les effets du phénomène climatique El Niño et de violents incendies.…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "ccfab44c6c3f",
+  "url": "https://www.20minutos.es/ciencia/calor-extremo-asociado-nino-pondra-riesgo-mas-4-000-especies-vertebrados_7068330_0.html",
+  "title": "El calor extremo asociado a El Niño pondrá en riesgo a más de 4.000 especies de vertebrados",
+  "domain": "20minutos.es",
+  "source_country": "",
+  "source_name": "20minutos",
+  "language": "Spanish",
+  "topic": "heatwave",
+  "topics": [
+   "heatwave"
+  ],
+  "seendate": "20261201T170533Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": true,
+  "mentions_political_responsibility": false,
+  "omits_climate": false,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "calor extremo"
+   ],
+   "climate_terms": [
+    "calentamiento global"
+   ],
+   "political_terms": [],
+   "excerpt": "El calor extremo asociado a El Niño pondrá en riesgo a más de 4.000 especies de vertebrados Basado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas. Elígenos como tu fuente preferida en Google. El estudio del CSIC identifica entre las especies afectadas a 1.717 anfibios…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "941d8cba5d78",
+  "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/com-el-nino-governo-faz-plano-contra-incendios-em-3-rodovias-da-amazonia.shtml",
+  "title": "Com El Niño, governo faz plano contra incêndios em 3 rodovias da amazônia",
+  "domain": "folha.uol.com.br",
+  "source_country": "",
+  "source_name": "Folha de S.Paulo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T165900Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndio",
+    "incêndios",
+    "incêndios florestais"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo",
+    "autoridades",
+    "responsabilidade"
+   ],
+   "excerpt": "O governo federal prepara uma operação de prevenção e combate a incêndios florestais ao longo de três dos principais corredores rodoviários da amazônia, diante do risco de intensificação do El Niño até o começo de 2027. Conforme informações obtidas pela Folha, a iniciativa foi articulada pela Casa Civil da Presidência…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "d5bfef6e1be9",
+  "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/com-el-nino-governo-faz-plano-contra-incendios-em-3-rodovias-da-amazonia.shtml",
+  "title": "Com El Niño, governo faz plano contra incêndios em 3 rodovias da amazônia",
+  "domain": "folha.uol.com.br",
+  "source_country": "",
+  "source_name": "Folha de S.Paulo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T165900Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndio",
+    "incêndios",
+    "incêndios florestais"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo",
+    "autoridades",
+    "responsabilidade"
+   ],
+   "excerpt": "O governo federal prepara uma operação de prevenção e combate a incêndios florestais ao longo de três dos principais corredores rodoviários da amazônia, diante do risco de intensificação do El Niño até o começo de 2027. Conforme informações obtidas pela Folha, a iniciativa foi articulada pela Casa Civil da Presidência…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "dd3da5e84d64",
+  "url": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html",
+  "title": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
+  "domain": "lemonde.fr",
+  "source_country": "",
+  "source_name": "Le Monde",
+  "language": "French",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T165845Z",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "inondations"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "Face à ces puissantes intempéries, divers grands sites touristiques de Los Angeles ont décidé de garder portes closes. De nombreuses écoles du sud de la Californie sont aussi fermées."
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "ffab55714ac1",
+  "url": "https://www.lavanguardia.com/fotos/20261201/11698295/visita-kim-jong-pekin-ataques-kiev-imagenes-dia.html",
+  "title": "La visita de Kim Jong-un a Pekín y los ataques en Kyiv, en las imágenes del día",
+  "domain": "lavanguardia.com",
+  "source_country": "",
+  "source_name": "La Vanguardia",
+  "language": "Spanish",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T163450Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incendio",
+    "incendios"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "ministro",
+    "presidente",
+    "parlamento",
+    "derecha"
+   ],
+   "excerpt": "…en las imágenes del día FOTOGALERÍA El viaje del líder norcoreano a China y los incendios tras el impacto de misiles en Ucrania, entre las imágenes del día La visita de Kim Jong-un a Pekín y los ataques en Kyiv, en las imágenes del día Cerrar 1 / 1 · Las banderas de Corea del Norte y China ondean en la Plaza de Tiananm…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "3dd2f35daa91",
+  "url": "https://www.clarin.com/mundo/angeles-azotada-potente-tormenta-asociada-nino-ordenan-evacuaciones-cierran-atracciones-turisticas_0_qYOxO1grbr.html",
+  "title": "Los Ángeles es azotada por una potente tormenta asociada a El Niño: ordenan evacuaciones y cierran atracciones turísticas",
+  "domain": "clarin.com",
+  "source_country": "",
+  "source_name": "Clarín (AR)",
+  "language": "Spanish",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T163419Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incendios",
+    "inundaciones"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "autoridades"
+   ],
+   "excerpt": "…s preparativos ante el temporal, que podría afectar tanto a laderas dañadas por incendios recientes como a barrios densamente poblados. Entre los sitios cerrados por mal tiempo figuraban el zoológico de Los Ángeles, el Getty Center y Universal Studios Hollywood. Además, el NWS advirtió sobre la posibilidad de crecidas,…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "bc6760b36a1a",
+  "url": "https://www.liberation.fr/international/moyen-orient/a-taybeh-en-cisjordanie-occupee-lamertume-des-chretiens-apres-lincendie-dune-eglise-par-des-colons-personne-ne-les-juge-cest-lanarchie-20261201_R5Z6N3QJKRCX3GM3XU3XBDHLZM/",
+  "title": "A Taybeh, en Cisjordanie occupée, l’amertume des chrétiens après l’incendie d’une église par des colons : «Personne ne les juge, c’est l’anarchie»",
+  "domain": "liberation.fr",
+  "source_country": "",
+  "source_name": "Libération",
+  "language": "French",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T160747Z",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incendie"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "gouvernement"
+   ],
+   "excerpt": "Après l’incendie du lieu saint, dans la nuit du 30 novembre au 1er décembre, les habitants catastrophés espèrent qu’un nouveau gouvernement en Israël permettra de mettre fin à l’impunité des attaquants et aux violences récurrentes ciblant les croyants palestiniens."
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "e65aae9146e5",
+  "url": "https://www.20minutos.es/andalucia/sevilla/las-recomendaciones-los-bomberos-sevilla-para-prevenir-incendios-por-baterias-ventilacion-lugares-secos-evitar-calor_7068280_0.html",
+  "title": "Las recomendaciones de los bomberos de Sevilla para prevenir los incendios a causa de las baterías",
+  "domain": "20minutos.es",
+  "source_country": "",
+  "source_name": "20minutos",
+  "language": "Spanish",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T160513Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "incendio",
+    "incendios"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "Las recomendaciones de los bomberos de Sevilla para prevenir incendios por baterías: ventilación, lugares secos y evitar el calor Basado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas. Elígenos como tu fuente preferida en Google. La iniciativa se produce a raíz de una…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "afc477fdd77f",
+  "url": "https://www.liberation.fr/societe/simulation-de-tsunami-dinondation-ou-daccident-industriel-le-dispositif-fr-alert-teste-dans-plusieurs-departements-cette-semaine-20261201_UL7XWUCPIZDFZL4XNOLRKJBPHE/",
+  "title": "Simulation de tsunami, d’inondation ou d’accident industriel : le dispositif Fr-Alert testé dans plusieurs départements cette semaine",
+  "domain": "liberation.fr",
+  "source_country": "",
+  "source_name": "Libération",
+  "language": "French",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T135928Z",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "inondation"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "Des exercices de sécurité civile sont organisés jusqu’au jeudi 3 décembre autour de sites sensibles dans l’Hérault, la Drôme ou encore l’Ardèche. Les personnes concernées sont notifiées par message directement sur leur portable."
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "14b01e5781d0",
+  "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/amazonia-tem-o-novembro-com-maior-numero-de-incendios-desde-2004.shtml",
+  "title": "Amazônia tem o novembro com maior número de incêndios desde 2004",
+  "domain": "folha.uol.com.br",
+  "source_country": "",
+  "source_name": "Folha de S.Paulo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T135900Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incêndio",
+    "incêndios",
+    "incêndios florestais"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "governo",
+    "ministro"
+   ],
+   "excerpt": "A amazônia brasileira teve o novembro com o maior número de incêndios para o mês em mais de duas décadas, segundo dados do Inpe (Instituto Nacional de Pesquisas Espaciais). Durante o mês passado, foram contabilizados 21.638 focos de incêndio na floresta tropical, um recorde desde 2004, ano no qual em novembro houve 26.…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "ab4fc66713e7",
+  "url": "https://elpais.com/educacion/2026-12-01/la-policia-detiene-a-un-adolescente-en-torrent-valencia-por-amenazar-con-un-rifle-en-un-video-a-sus-companeros-de-instituto.html",
+  "title": "La policía detiene a un adolescente en Torrent (Valencia) por amenazar con un rifle en un vídeo a sus compañeros de instituto",
+  "domain": "elpais.com",
+  "source_country": "",
+  "source_name": "El País",
+  "language": "Spanish",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T134306Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "incendio"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "…vídeo a sus compañeros de instituto El centro educativo ha sufrido un conato de incendio en otro suceso no relacionado con el arresto La Policía Nacional ha detenido este martes a un adolescente de 16 años acusado de un delito de amenazas por publicar en redes sociales un vídeo en el que, con un rifle en la mano y vest…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "c5abe30da20b",
+  "url": "https://www.abc.es/sociedad/supernino-deja-rareza-extrema-seis-veces-probable-20261201142103-nt.html",
+  "title": "El Superniño deja de ser una rareza extrema: ahora es seis veces más probable",
+  "domain": "abc.es",
+  "source_country": "",
+  "source_name": "ABC",
+  "language": "Spanish",
+  "topic": "heatwave",
+  "topics": [
+   "heatwave"
+  ],
+  "seendate": "20261201T132104Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": true,
+  "mentions_political_responsibility": false,
+  "omits_climate": false,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "calor extremo",
+    "olas de calor"
+   ],
+   "climate_terms": [
+    "cambio climático",
+    "calentamiento global"
+   ],
+   "political_terms": [],
+   "excerpt": "…niversidad de Chicago estima que habrá 857.000 las muertes de más vinculadas al calor extremo entre junio de 2026 y marzo de 2027. La FAO calcula que cerca de 49 millones de personas más podrían sufrir inseguridad alimentaria aguda a finales de 2027 debido al episodio de El Niño.…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "aa1a5b30187b",
+  "url": "https://redir.folha.com.br/redir/online/ambiente/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/el-nino-ja-deixa-marca-no-brasil-com-queimadas-no-norte-e-chuvas-intensas-no-sul.shtml",
+  "title": "El Niño já deixa marca no Brasil, com queimadas no Norte e chuvas intensas no Sul",
+  "domain": "folha.uol.com.br",
+  "source_country": "",
+  "source_name": "Folha de S.Paulo (BR)",
+  "language": "Portuguese",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire",
+   "floods"
+  ],
+  "seendate": "20261201T132000Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": true,
+  "mentions_political_responsibility": true,
+  "omits_climate": false,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "calor extremo",
+    "enchentes",
+    "incêndios",
+    "incêndios florestais",
+    "inundações",
+    "ondas de calor"
+   ],
+   "climate_terms": [
+    "mudança climática",
+    "mudanças climáticas",
+    "emergência climática"
+   ],
+   "political_terms": [
+    "governo"
+   ],
+   "excerpt": "…, Chicago e Stanford, projeta 13,3 mil mortes em excesso no Brasil por causa do calor extremo. \"Vamos ver uma intensificação dessas chuvas mais fortes e desastres no Sul\", projeta o climatologista Lincoln Alves, coordenador-geral de Integração Multinível e Análise de Risco do Ministério do Meio Ambiente. Por lá, há ris…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "860d604eb53f",
+  "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
+  "title": "Sorge vor Flächenbrand: Peking greift in Aktienmärkte ein",
+  "domain": "tagesschau.de",
+  "source_country": "",
+  "source_name": "Tagesschau (ARD)",
+  "language": "German",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T125204Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "Flächenbrand"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "Regierung",
+    "Behörden"
+   ],
+   "excerpt": "Sorge vor Flächenbrand Peking greift in Aktienmärkte ein In China fallen die Aktienkurse schon seit fünf Monaten. Die Führung in Peking hat nun mit einer ungewöhnlichen Anordnung in den Markt eingegriffen. Weitere Eingriffe könnten folgen. Die westlichen Börsen hat es im November hart getroffen, aber die Anlegerinnen u…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "816a7bdcf13e",
+  "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+  "title": "Shoppers and staff rescued from flooded retail park",
+  "domain": "bbc.co.uk",
+  "source_country": "",
+  "source_name": "BBC News",
+  "language": "English",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T120811Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "flooding",
+    "floods"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "…anel Share page Copy link About sharing Related topics Scotland Follow Scotland Floods Follow Floods Kilmarnock Follow Kilmarnock Severe weather Follow Severe weather Read description…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "c28884df3202",
+  "url": "https://www.eldiario.es/internacional/informe-onu-culpa-israel-crimenes-guerra-lesa-humanidad-libano_1_13707683.html",
+  "title": "Un informe de la ONU culpa a Israel de crímenes de guerra y lesa humanidad en Líbano",
+  "domain": "eldiario.es",
+  "source_country": "",
+  "source_name": "elDiario.es",
+  "language": "Spanish",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T115455Z",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incendios",
+    "incendios forestales"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "gobierno",
+    "autoridades"
+   ],
+   "excerpt": "…=\"subtitle\">Bomberos de Líbano denuncian que Israel está provocando a propósito incendios forestales en el sur del país </p></div><p class=\"article-text\"> Israel ha cometido violaciones del derecho internacional constitutivas de cr&iacute;menes de guerra y que podr&iacute;an tambi&eacute;n constituir cr&iacute;…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "9bb08a4a46d1",
+  "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+  "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+  "domain": "bbc.co.uk",
+  "source_country": "",
+  "source_name": "BBC News",
+  "language": "English",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T111910Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "flash floods",
+    "flood",
+    "flooding",
+    "floods",
+    "wildfires"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "Los Angeles braces for 'life-threatening' storms and flash floods - Published Southern California residents are bracing for a powerful winter storm that could bring life-threatening flash flooding and has already triggered evacuations. The National Weather Service (NWS) warned of the possibility of \"locally catastrophi…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "47cb2f379a95",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research",
+  "title": "Wildfires pose high risk to a third of England’s critical infrastructure, research shows",
+  "domain": "theguardian.com",
+  "source_country": "",
+  "source_name": "The Guardian",
+  "language": "English",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T111603Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": true,
+  "mentions_political_responsibility": true,
+  "omits_climate": false,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "blaze",
+    "flood",
+    "flooding",
+    "heatwave",
+    "wildfire",
+    "wildfires"
+   ],
+   "climate_terms": [
+    "climate change",
+    "climate breakdown"
+   ],
+   "political_terms": [
+    "government",
+    "funding"
+   ],
+   "excerpt": "…g 2026 the second worst year on record. July’s wildfires included a devastating blaze close to the Sizewell B nuclear power station in Suffolk, which destroyed vast areas of a protected nature reserve. Conservationists are warning that the country must urgently strengthen its natural defences in the face of increased w…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "b39753607e9e",
+  "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+  "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
+  "domain": "bbc.co.uk",
+  "source_country": "",
+  "source_name": "BBC News",
+  "language": "English",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T105633Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "flood",
+    "flooding",
+    "torrential rain"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "Nearly 200 rescued from flooded retail park as rain disruption continues - Published Nearly 200 people had to be rescued at a retail park in East Ayrshire after a day of heavy rain brought flooding and travel disruption across much of Scotland. The Scottish Fire and Rescue Service (SFRS) said its crews used lifeboats t…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "4c104b497e8c",
+  "url": "https://www.rtp.pt/noticias/mundo/cheias-afetam-mais-de-um-milhao-de-mocambicanos-e-el-nino-ameaca-agravar-situacao_n1782667",
+  "title": "Cheias afetam mais de um milhão de moçambicanos e El Niño ameaça agravar situação",
+  "domain": "rtp.pt",
+  "source_country": "",
+  "source_name": "RTP (PT)",
+  "language": "Portuguese",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T092619Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": true,
+  "mentions_political_responsibility": true,
+  "omits_climate": false,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "inundações"
+   ],
+   "climate_terms": [
+    "alterações climáticas"
+   ],
+   "political_terms": [
+    "autoridades"
+   ],
+   "excerpt": "…ntam insegurança alimentar em Moçambique devido ao impacto das recentes cheias, inundações e secas, situação que poderá agravar-se com o fenómeno climático El Niño, alertou fonte oficial. \"Serão cerca de cinco milhões de pessoas que serão afetadas\", afirmou a secretária-executiva do Secretariado Técnico de Segurança Al…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "713c51031103",
+  "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html",
+  "title": "Sturm in Los Angeles - Behörden warnen vor schweren Überschwemmungen",
+  "domain": "tagesschau.de",
+  "source_country": "",
+  "source_name": "Tagesschau (ARD)",
+  "language": "German",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261201T074417Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": true,
+  "omits_climate": true,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "Waldbränden",
+    "Überschwemmungen"
+   ],
+   "climate_terms": [],
+   "political_terms": [
+    "Behörden"
+   ],
+   "excerpt": "…ungen zu erwarten sind\". Besonders gefährdet seien Hänge, die vor Kurzem von Waldbränden betroffen waren. Dort könnten heftige Regenfälle Schlammlawinen und Geröllfluten auslösen. Deshalb wurden mehr als 200 Häuser vorsorglich evakuiert, zahlreiche weitere Menschen sollen sich darauf vorbereiten, im Notfall schnell ihr…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "47cdcac0f350",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/01/l-appel-des-villes-de-paris-lyon-lille-grenoble-et-marseille-a-rejoindre-l-initiative-de-traite-de-non-proliferation-des-energies-fossiles_6817145_3232.html",
+  "title": "L’appel des villes de Paris, Lyon, Lille, Grenoble et Marseille à « rejoindre l’initiative de traité de non-prolifération des énergies fossiles »",
+  "domain": "lemonde.fr",
+  "source_country": "",
+  "source_name": "Le Monde",
+  "language": "French",
+  "topic": "heatwave",
+  "topics": [
+   "heatwave"
+  ],
+  "seendate": "20261201T060008Z",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": true,
+  "mentions_political_responsibility": false,
+  "omits_climate": false,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "canicule"
+   ],
+   "climate_terms": [
+    "énergies fossiles"
+   ],
+   "political_terms": [],
+   "excerpt": "Après la canicule de l’été 2026, Arnaud Deslandes, Grégory Doucet, Emmanuel Grégoire, Michèle Rubirola et Laurence Ruffin rappellent que 90 % des efforts d’adaptation seront à déployer dans les villes. Ils invitent les collectivités et plus généralement la diplomatie française à s’engager en urgence dans une action int…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "232ca687fa99",
+  "url": "https://www.eldiario.es/caballodenietzsche/carne-industrial-carne-pasto-soberania-alimentaria-popular-transformadora_132_13700998.html",
+  "title": "Ni carne industrial ni carne \"de pasto\". Hacia una soberanía alimentaria popular y transformadora",
+  "domain": "eldiario.es",
+  "source_country": "",
+  "source_name": "elDiario.es",
+  "language": "Spanish",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T050215Z",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": true,
+  "mentions_political_responsibility": true,
+  "omits_climate": false,
+  "omits_political": false,
+  "evidence": {
+   "topic_terms": [
+    "incendios"
+   ],
+   "climate_terms": [
+    "gases de efecto invernadero"
+   ],
+   "political_terms": [
+    "financiación",
+    "responsabilidad",
+    "extrema derecha",
+    "derecha"
+   ],
+   "excerpt": "…ro territorio, el aumento gradual de las temperaturas, las sequ&iacute;as o los incendios forman parte de una cotidianeidad que nos acompa&ntilde;a cada verano. Las cat&aacute;strofes naturales, cada vez m&aacute;s habituales, golpean las comunidades m&aacute;s vulnerables, mientras las grandes corporaciones contin&uac…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "ca99d37493a9",
+  "url": "https://www.telegraph.co.uk/news/2026/12/01/hunt-for-arsonists-london-house-fire/",
+  "title": "Hunt for arsonists after man dies following London house fire",
+  "domain": "telegraph.co.uk",
+  "source_country": "",
+  "source_name": "The Daily Telegraph",
+  "language": "English",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "20261201T003947Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "blaze"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "Detectives are searching for two men after an arson attack in east London that led to the death of a 62-year-old man. The Metropolitan Police said Mark Hurley was not the target of the attack in Hornchurch on Nov 15. Officers were called by the London Fire Brigade at 10.15pm following reports of a fire at Cowdray Way.…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "1793e6d3fc86",
+  "url": "https://www.20minutes.fr/monde/etats-unis/4267006-20261201-etats-unis-violente-tempete-va-frapper-los-angeles-inondations-attendues?at_medium=display&at_campaign=149",
+  "title": "Etats-Unis : Une violente tempête va frapper Los Angeles, des inondations attendues",
+  "domain": "20minutes.fr",
+  "source_country": "",
+  "source_name": "20 Minutes",
+  "language": "French",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire",
+   "floods"
+  ],
+  "seendate": "20261130T233606Z",
+  "socialimage": "",
+  "text_available": true,
+  "low_confidence": false,
+  "mentions_climate": true,
+  "mentions_political_responsibility": false,
+  "omits_climate": false,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "crues",
+    "incendies",
+    "inondations"
+   ],
+   "climate_terms": [
+    "changement climatique"
+   ],
+   "political_terms": [],
+   "excerpt": "…e tomber des arbres sur les lignes électriques, prévient la maire. Le risque de crues soudaines concerne aussi les reliefs. Selon Daniel Swain, climatologue à l’Université de Californie, « il est rare d’observer dans le sud de la Californie un épisode pluvieux présentant un risque réellement élevé de crues soudaines, t…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "bbdc2783a1f1",
+  "url": "https://www.lemonde.fr/planete/article/2026/11/30/los-angeles-se-prepare-a-une-violente-tempete-inondations-attendues_6816693_3244.html",
+  "title": "Los Angeles se prépare à une violente tempête, inondations attendues",
+  "domain": "lemonde.fr",
+  "source_country": "",
+  "source_name": "Le Monde",
+  "language": "French",
+  "topic": "floods",
+  "topics": [
+   "floods"
+  ],
+  "seendate": "20261130T222718Z",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "inondations"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "« Ne prêtez pas attention aux réseaux sociaux qui minimisent l’importance de cette tempête. Il s’agit d’une tempête très grave » dont les « répercussions seront nombreuses », alerte le service météorologique national."
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
   "id": "13c9b6758347",
   "url": "https://observador.pt/2026/11/30/incendio-destroi-casa-e-deixa-casal-de-62-anos-desalojado-em-sao-joao-de-negrilhos/",
   "title": "Incêndio em Beja deixa casal de 62 anos desajolado",
@@ -120,37 +2080,6 @@
     "presidente"
    ],
    "excerpt": "…blemas dentro do próprio teatro, como se cair uma estrutura, como um choque, um incêndio. Então, tudo isso foi apurado por ele e a gente entendeu que estava na hora do teatro fazer uma grande reforma e restauro\", explicou o diretor. Teatro Deodoro foi inaugurado em 1910 — Foto: Reprodução/TV Asa Branca O processo para…"
-  },
-  "fetched_at": "20261130T170552Z"
- },
- {
-  "id": "b39753607e9e",
-  "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-  "title": "Rail line and roads closed by flooding as heavy rain sweeps in",
-  "domain": "bbc.co.uk",
-  "source_country": "",
-  "source_name": "BBC News",
-  "language": "English",
-  "topic": "floods",
-  "topics": [
-   "floods"
-  ],
-  "seendate": "20261130T163129Z",
-  "socialimage": "",
-  "text_available": true,
-  "low_confidence": false,
-  "mentions_climate": false,
-  "mentions_political_responsibility": false,
-  "omits_climate": true,
-  "omits_political": true,
-  "evidence": {
-   "topic_terms": [
-    "flood",
-    "flooding"
-   ],
-   "climate_terms": [],
-   "political_terms": [],
-   "excerpt": "Rail line and roads closed by flooding as heavy rain sweeps in - Published Heavy rain is causing travel disruption across Scotland with rail services hit and a number of roads forced to close due to flooding. The A83 at the Rest and Be Thankful has been shut after three landslides with traffic now being diverted via th…"
   },
   "fetched_at": "20261130T170552Z"
  },
@@ -340,16 +2269,19 @@
   "evidence": {
    "topic_terms": [
     "incêndio",
-    "incêndios"
+    "incêndios",
+    "incêndios florestais"
    ],
    "climate_terms": [],
    "political_terms": [
     "governo",
-    "ministro"
+    "ministro",
+    "presidente",
+    "autoridades"
    ],
-   "excerpt": "…formações de estados do Norte e do Centro-Oeste sobre o trabalho de combate aos incêndios e manda o governo federal explicar como irá assegurar a manutenção de brigadas federais em territórios em que o risco de queimadas ainda é elevado. Segundo o ministro, 9 dos 10 municípios com maior incidência de focos de incêndio…"
+   "excerpt": "…(30) que o governo federal reforce a atuação no Pará e no Maranhão no combate a incêndios, impulsionados pelo El Niño. O magistrado deu cinco dias para que o governo federal mobilize a Força Nacional, articule apoio de Corpos de Bombeiros de outros estados e acione as Forças Armadas \"na medida necessária ao enfrentamen…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "a5cda3579f48",
@@ -1841,7 +3773,7 @@
    "political_terms": [],
    "excerpt": "…a lo largo de las décadas pueden aumentar considerablemente la exposición a las inundaciones\", apunta Oluwaseyi A. Dasho, autor principal del estudio y doctorado reciente del Departamento de Geociencias de Virginia Tech. \"Nuestro estudio demuestra que no podemos comprender plenamente las futuras inundaciones costeras s…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "4e43ece25dd2",
@@ -2041,7 +3973,7 @@
    "political_terms": [],
    "excerpt": "Le Pérou et l'Équateur en proie à des inondations monstres attribuées à El Niño Au Pérou, des milliers de personnes ont été touchées, vendredi 27 novembre, par des pluies diluviennes qui ont provoqué de vastes inondations. Même constat et mêmes scènes de désolation chez le voisin du nord, l’Équateur, également frappé p…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "48f3508bfba8",
@@ -3624,7 +5556,7 @@
    "political_terms": [],
    "excerpt": "One flood threat eases as another looms: Heavy rain takes aim at Southern California - Click here to listen to this article - Share via See more from the L.A. Times in Google Search. Set us as preferred The worst of this week’s exceptionally high king tides is finally over, but weather officials spent Thanksgiving Da…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "d0330c913522",
@@ -4299,7 +6231,7 @@
    ],
    "excerpt": "Nepal declarará muertos a los más de 5.000 desaparecidos en las inundaciones de agosto 1.400 fallecidos La ausencia de certificados de defunción ha impedido a muchas familias reclamar indemnizaciones, formalizar la transmisión de propiedades o resolver otras cuestiones legales Nepal ha iniciado los trámites para declar…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "f83b3b0c1939",
@@ -5024,7 +6956,7 @@
    "political_terms": [],
    "excerpt": "…ting the odds of not just swamped streets and high tides — but also a potential flood of poisonous mushrooms. And if foragers mistakenly consume the fungi, officials are worried of another surge of near-fatal illnesses. “With El Niño expected to bring increased rainfall to parts of California, we are concerned that the…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "dbf1f5ff4074",
@@ -5121,7 +7053,7 @@
    ],
    "excerpt": "… Cairo on Wednesday, killing at least 31 people, Egyptian authorities said. The blaze on the ring road, a key artery that encircles the Egyptian capital, also injured at least 21 people and left more than two dozen cars and motorcycles charred, according to the latest figures released by the health ministry. State medi…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "c3e4608c53c9",
@@ -6170,7 +8102,7 @@
    "political_terms": [],
    "excerpt": "Tuesday’s tides flooded low-lying areas along the coast. High tides forecast for Wednesday and Thursday are expected to further threaten the state."
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "b8fed400bc9e",
@@ -6300,7 +8232,7 @@
    "political_terms": [],
    "excerpt": "…bles. Météo-France a déclenché ce mardi après-midi la vigilance orange pluie et inondation pour le Var et les Alpes-Maritimes. L’alerte entrera en vigueur dès minuit et restera active jusqu’à mercredi 22 heures. Ce nouvel épisode méditerranéen s’installe sur la région Provence-Alpes-Côte-d'Azur dans la soirée avant de…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "88fb26125ffe",
@@ -6463,7 +8395,7 @@
    ],
    "excerpt": "…e, à medida que o clima continuar a aquecer, podemos esperar que os períodos de calor extremo se tornem mais longos, mais frequentes e mais intensos\", afirmou Ross Thompson, cientista-chefe de saúde ambiental da UKHSA. \"É fundamental que indivíduos, comunidades, serviços de saúde e assistência e organizações locais est…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "907e90ebfddc",
@@ -6691,7 +8623,7 @@
    "political_terms": [],
    "excerpt": "Estimate of 5,258 heat-associated fatalities prompts calls for urgent action to adapt to extreme temperatures"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "f3638cdb2b5c",
@@ -6951,7 +8883,7 @@
    "political_terms": [],
    "excerpt": "California coast faces historic flooding threat this week: Here’s what you need to know - Click here to listen to this article - Share via See more from the L.A. Times in Google Search. Set us as preferred SAN FRANCISCO — Extreme flooding on the California coast from rising seawater is possible from the San Francisco…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "15ae29f5f60e",
@@ -6988,7 +8920,7 @@
    ],
    "excerpt": "…nécessité de débroussailler en hiver. L’année 2026 empile les records. Jours de canicule, sécheresse, températures extrêmes ou encore incendies. Défigurés par des mégafeux longtemps incontrôlables, de nombreux territoires tentent aujourd’hui de mieux se préparer afin de limiter le risque de départs de feu l’été prochai…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "2ff77be5ec0f",
@@ -9704,7 +11636,7 @@
    "political_terms": [],
    "excerpt": "…dult males now outnumber snow crabs. The phenomenon was triggered by an extreme heatwave in 2018 and 2019, when the Bering Sea became nearly ice-free by early spring. The heatwave led to mass starvation and a collapse in the snow crab population, causing the death of about 10 billion crabs. Early signs of the devastati…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "71ec1e413d8c",
@@ -10136,7 +12068,7 @@
    ],
    "excerpt": "O Pará tem 66 dos seus 144 municípios em emergência devido aos incêndios florestais e à estiagem, em meio aos efeitos do El Niño. O reconhecimento dessa situação saiu no Diário Oficial da União da última quarta-feira (18). Com isso, as cidades podem solicitar recursos para ações de defesa civil ao Ministério da Integra…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "64a3ceeb6580",
@@ -10577,7 +12509,7 @@
    "political_terms": [],
    "excerpt": "…ez le découvrir, selon nos invités, presque toutes les terres le sont. La terre crue est partout, gratuite, et n'appartient à aucune grande firme. Pendant des millénaires, l'humanité a bâti avec elle. Elle n'a pas attendu les fours à chaux, à briques ou à ciment, chauffés de 900 à 1 450 degrés, pour se protéger de la p…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "82717aeae907",
@@ -11145,7 +13077,7 @@
    "political_terms": [],
    "excerpt": "From the Arctic to the tropics, unusual weather and extreme heat is sparking worry about how quickly humans are reshaping the Earth’s natural processes."
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "cdf962ccf60f",
@@ -14456,7 +16388,7 @@
    ],
    "excerpt": "…nas atingiram nesta semana nível péssimo de qualidade do ar em meio a fumaça de incêndios florestais, agravados pelo El Niño. Nos municípios de Barreirinha, Itapiranga, Parintins e São Sebastião do Uatumã, a concentração de partículas finas (MP2,5) ultrapassou 125 microgramas por metro cúbico, segundo o Centro de Monit…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "31a2f15564d7",
@@ -16146,7 +18078,7 @@
    "political_terms": [],
    "excerpt": "From floods to extreme heat: The human cost of Australia’s changing climate Updated November 13, 2026 — 4:33pm,first published August 6, 2026 — 3:36pm You have reached your maximum number of saved items. Remove items from your saved list to add more. No gift articles left You've used all of your gift articles. 3 more w…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "13284e1a0fae",
@@ -16372,7 +18304,7 @@
    ],
    "excerpt": "…climática em todo o estado em razão da estiagem severa e do aumento do risco de incêndios florestais associados aos efeitos do El Niño. A medida vale por 120 dias. O decreto permite reforçar a atuação dos órgãos públicos na prevenção e no combate ao fogo. \"O decreto fortalece a capacidade do Estado de agir diante da es…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "66507cc82409",
@@ -19211,7 +21143,7 @@
    "political_terms": [],
    "excerpt": "…rascas podrían incluir en en Galicia, Extremadura y el oeste de Castilla y León inundaciones locales y crecidas de ríos y barrancos, así como posibles deslizamientos de tierra Las precipitaciones serán este martes, fuertes y persistentes en Galicia, el macizo Galaico-Leonés, Sistema Central, Extremadura, suroeste de Ca…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "181da08701fc",
@@ -19959,7 +21891,7 @@
    ],
    "excerpt": "El Gobierno Vasco activa en plan de emergencias ante el incendio de Zaldibia, que quema 80 hectáreas Foco activo Uno de los flancos del incendio se habría descontrolado y podría poner en riesgo algunos bienes situados en las proximidades El Departamento de Seguridad del Gobierno Vasco ha declarado este lunes la Situaci…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "ec011165578a",
@@ -23565,7 +25497,7 @@
    "political_terms": [],
    "excerpt": "Near 90 in November as Santa Anas bring fire risk plus heat, especially along the coast - Click here to listen to this article - Share via See more from the L.A. Times in Google Search. Set us as preferred With that cool, rainy Halloween now a memory, Santa Ana winds are moving into Southern California starting Thurs…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "b19ed1c562cc",
@@ -25631,7 +27563,7 @@
    ],
    "excerpt": "…utilities are seeking a permanent cap on shareholder liability for catastrophic wildfires, as a criminal investigation into Southern California Edison’s role in the deadly Eaton fire continues. - Under the proposal, customers could be left paying more through their electric bills if a utility is found to have acted imp…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "f8208ec8f8f5",
@@ -31296,7 +33228,7 @@
    "political_terms": [],
    "excerpt": "… and the water pouring down the street and into the storm drains was far from a deluge. But the 37-year peninsula resident said he was worried about what was to come in the months ahead. Whether severe storms will materialize this winter remains an unanswered question. Despite the uncertainty, Sharp said one thing is c…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "b5ba8499623f",
@@ -33947,7 +35879,7 @@
    ],
    "excerpt": "…e state’s already battered coast. The National Weather Service issued a coastal flood warning that goes into effect Sunday morning and lasts through Thursday afternoon, saying it expects “significant coastal flooding” in San Diego and Orange counties that will inundate low-lying homes, businesses and critical infrastru…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "5aa99f5646e2",
@@ -34803,21 +36735,23 @@
   ],
   "seendate": "20261024T033001Z",
   "socialimage": "",
-  "text_available": false,
-  "low_confidence": true,
+  "text_available": true,
+  "low_confidence": false,
   "mentions_climate": false,
   "mentions_political_responsibility": false,
   "omits_climate": true,
   "omits_political": true,
   "evidence": {
    "topic_terms": [
-    "incendios"
+    "incendio",
+    "incendios",
+    "incendios forestales"
    ],
    "climate_terms": [],
    "political_terms": [],
-   "excerpt": "…fica el tipo de vegetación que se regenera, haciendo más difícil que se repitan incendios…"
+   "excerpt": "…fica el tipo de vegetación que se regenera, haciendo más difícil que se repitan incendios Ante los incendios forestales cada vez más intensos y peligrosos, quizá haya llegado el momento de mirar más allá de la extinción y replantearnos también cómo gestionamos el territorio una vez apagado el fuego. En los últimos tiem…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "8d7e11381a98",
@@ -36852,7 +38786,7 @@
    "political_terms": [],
    "excerpt": "…nesday could help extinguish what chance remained of another large, destructive blaze taking off in Southern California anytime soon, said Matt Shameson, a meteorologist with the U.S. Forest Service. This week’s storm brought localized flooding to several freeways by Thursday morning, including parts of Highway 101 in…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "cec5564c7f25",
@@ -52817,7 +54751,7 @@
    ],
    "excerpt": "…ia See more from the L.A. Times in Google Search. Set us as preferred A coastal flood warning covered beaches from Malibu to San Diego on Saturday as Tropical Storm Rachel moved toward Southern California, while Long Beach kept some oceanfront residents under an evacuation order, and Newport Beach closed piers and temp…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "9da2b2920c6e",
@@ -53110,7 +55044,7 @@
    "political_terms": [],
    "excerpt": "…condido, Palm Springs and Twentynine Palms. A moderate risk means that numerous flash floods are likely, and that many streams may flood. There is a chance that the San Diego River near Fashion Valley could reach minor flood stage. There’s also a 15% chance of that occurring in Oceanside, San Clemente, Laguna Niguel, R…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "270dbf5ff757",
@@ -53745,7 +55679,7 @@
    "political_terms": [],
    "excerpt": "Newport Beach, other coastal spots hit by flooding: ‘We’re preparing for more damage’ - Click here to listen to this article - Share via See more from the L.A. Times in Google Search. Set us as preferred Newport Beach expected intense surf Friday, but the high tide turned out to be much worse than the estimates. Wate…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "962b7c1fb935",
@@ -225566,7 +227500,7 @@
    ],
    "excerpt": "…conclusion that the heat island impact alone accounted for roughly half the 130 heat-related deaths. Jo Shields, head of sustainability for Mandy's housing association Walsall Housing Group, known as whg - which owns 23,000 homes across Walsall and the Midlands - hears the same complaint time and again. \"The heat gain…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "76881703c9dd",
@@ -262312,7 +264246,7 @@
    ],
    "excerpt": "…nd it’s crucial this continues. “To avoid the swing between extreme drought and flooding and to secure water supplies for food production, we urgently need investment in water infrastructure and a more effective planning system.”…"
   },
-  "fetched_at": "20261130T170552Z"
+  "fetched_at": "20261202T000232Z"
  },
  {
   "id": "01ff4ac7cfab",
@@ -277101,5 +279035,65 @@
    "excerpt": "Paris : en cas de canicule, on pourra se baigner au canal Saint-Martin et dans le bassin de la Villette dès le mois de mai"
   },
   "fetched_at": "20261130T170552Z"
+ },
+ {
+  "id": "75074bc5c0cd",
+  "url": "https://www.leparisien.fr/seine-et-marne-77/un-bebe-et-sa-mere-secourus-60-personnes-evacuees-comment-le-personnel-a-gere-lincendie-a-lhopital-de-fontainebleau-01-12-2026-K5VC6XYM65BTBIJNFX234VCTNQ.php",
+  "title": "Un bébé et sa mère secourus, 60 personnes évacuées : comment le personnel a géré l’incendie à l’hôpital de Fontainebleau",
+  "domain": "leparisien.fr",
+  "source_country": "",
+  "source_name": "Le Parisien",
+  "language": "French",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "incendie"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "…bébé et sa mère secourus, 60 personnes évacuées : comment le personnel a géré l’incendie à l’hôpital de Fontainebleau…"
+  },
+  "fetched_at": "20261202T000232Z"
+ },
+ {
+  "id": "80d661431a49",
+  "url": "https://www.leparisien.fr/val-de-marne-94/saint-mande-important-incendie-dans-le-centre-ville-une-creche-evacuee-01-12-2026-ZEP6B7DYHBBGDISARNZRES3QGI.php",
+  "title": "Saint-Mandé : 19 véhicules endommagés par un incendie, une crèche évacuée",
+  "domain": "leparisien.fr",
+  "source_country": "",
+  "source_name": "Le Parisien",
+  "language": "French",
+  "topic": "wildfire",
+  "topics": [
+   "wildfire"
+  ],
+  "seendate": "",
+  "socialimage": "",
+  "text_available": false,
+  "low_confidence": true,
+  "mentions_climate": false,
+  "mentions_political_responsibility": false,
+  "omits_climate": true,
+  "omits_political": true,
+  "evidence": {
+   "topic_terms": [
+    "incendie"
+   ],
+   "climate_terms": [],
+   "political_terms": [],
+   "excerpt": "Saint-Mandé : 19 véhicules endommagés par un incendie, une crèche évacuée"
+  },
+  "fetched_at": "20261202T000232Z"
  }
 ]
