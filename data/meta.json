@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-05T14:30:18Z",
+ "last_updated": "2026-12-06T14:32:25Z",
  "window_days": 90,
  "pruned": false,
  "since": "2025-01-27",
@@ -12,29 +12,29 @@
   "it",
   "pt"
  ],
- "total_articles": 8586,
- "total_omits_climate": 6993,
- "total_omits_political": 4460,
+ "total_articles": 8612,
+ "total_omits_climate": 7018,
+ "total_omits_political": 4476,
  "by_language": {
   "Portuguese": {
-   "total": 2115,
-   "omits_climate": 1792,
-   "omits_political": 938
+   "total": 2128,
+   "omits_climate": 1803,
+   "omits_political": 943
   },
   "Spanish": {
-   "total": 2105,
-   "omits_climate": 1693,
-   "omits_political": 873
-  },
-  "French": {
-   "total": 2321,
-   "omits_climate": 2031,
-   "omits_political": 1551
+   "total": 2110,
+   "omits_climate": 1699,
+   "omits_political": 877
   },
   "English": {
-   "total": 1131,
-   "omits_climate": 796,
-   "omits_political": 592
+   "total": 1134,
+   "omits_climate": 799,
+   "omits_political": 595
+  },
+  "French": {
+   "total": 2326,
+   "omits_climate": 2036,
+   "omits_political": 1555
   },
   "Italian": {
    "total": 248,
@@ -49,19 +49,19 @@
  },
  "by_topic": {
   "wildfire": {
-   "total": 5320,
-   "omits_climate": 4488,
-   "omits_political": 2565
+   "total": 5334,
+   "omits_climate": 4502,
+   "omits_political": 2573
   },
   "floods": {
-   "total": 2207,
-   "omits_climate": 1742,
-   "omits_political": 1114
+   "total": 2217,
+   "omits_climate": 1750,
+   "omits_political": 1119
   },
   "heatwave": {
-   "total": 1631,
-   "omits_climate": 1029,
-   "omits_political": 1024
+   "total": 1633,
+   "omits_climate": 1032,
+   "omits_political": 1027
   },
   "excess_deaths": {
    "total": 126,
@@ -72,21 +72,21 @@
  "top_sources": [
   {
    "domain": "eldiario.es",
-   "total": 825,
-   "omits_climate": 648,
-   "omits_political": 231
+   "total": 829,
+   "omits_climate": 652,
+   "omits_political": 232
   },
   {
    "domain": "g1.globo.com",
-   "total": 653,
-   "omits_climate": 579,
-   "omits_political": 360
+   "total": 659,
+   "omits_climate": 585,
+   "omits_political": 363
   },
   {
    "domain": "leparisien.fr",
-   "total": 497,
-   "omits_climate": 495,
-   "omits_political": 489
+   "total": 499,
+   "omits_climate": 497,
+   "omits_political": 491
   },
   {
    "domain": "lemonde.fr",
@@ -96,27 +96,27 @@
   },
   {
    "domain": "rtp.pt",
-   "total": 423,
-   "omits_climate": 385,
+   "total": 424,
+   "omits_climate": 386,
    "omits_political": 155
   },
   {
    "domain": "francetvinfo.fr",
-   "total": 459,
-   "omits_climate": 368,
-   "omits_political": 196
+   "total": 461,
+   "omits_climate": 370,
+   "omits_political": 198
   },
   {
    "domain": "20minutos.es",
-   "total": 367,
-   "omits_climate": 325,
-   "omits_political": 182
+   "total": 368,
+   "omits_climate": 326,
+   "omits_political": 183
   },
   {
    "domain": "oglobo.globo.com",
-   "total": 338,
-   "omits_climate": 279,
-   "omits_political": 114
+   "total": 342,
+   "omits_climate": 281,
+   "omits_political": 115
   },
   {
    "domain": "liberation.fr",
@@ -145,32 +145,32 @@
   {
    "domain": "elpais.com",
    "total": 236,
-   "omits_climate": 201,
-   "omits_political": 165
+   "omits_climate": 202,
+   "omits_political": 167
   },
   {
    "domain": "20minutes.fr",
-   "total": 252,
-   "omits_climate": 197,
+   "total": 253,
+   "omits_climate": 198,
    "omits_political": 122
   },
   {
    "domain": "nytimes.com",
-   "total": 170,
-   "omits_climate": 160,
-   "omits_political": 149
+   "total": 171,
+   "omits_climate": 161,
+   "omits_political": 150
+  },
+  {
+   "domain": "expresso.pt",
+   "total": 152,
+   "omits_climate": 150,
+   "omits_political": 126
   },
   {
    "domain": "lefigaro.fr",
    "total": 178,
    "omits_climate": 149,
    "omits_political": 62
-  },
-  {
-   "domain": "expresso.pt",
-   "total": 150,
-   "omits_climate": 148,
-   "omits_political": 125
   },
   {
    "domain": "folha.uol.com.br",
@@ -216,9 +216,9 @@
   },
   {
    "domain": "smh.com.au",
-   "total": 93,
-   "omits_climate": 80,
-   "omits_political": 60
+   "total": 94,
+   "omits_climate": 81,
+   "omits_political": 61
   }
  ]
 }
