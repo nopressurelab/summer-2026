@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-12T20:54:24Z",
+ "last_updated": "2026-12-13T20:02:59Z",
  "window_days": 90,
  "pruned": false,
  "since": "2025-01-27",
@@ -12,56 +12,56 @@
   "it",
   "pt"
  ],
- "total_articles": 8762,
- "total_omits_climate": 7141,
- "total_omits_political": 4547,
+ "total_articles": 8789,
+ "total_omits_climate": 7165,
+ "total_omits_political": 4560,
  "by_language": {
   "Portuguese": {
-   "total": 2195,
-   "omits_climate": 1860,
-   "omits_political": 975
-  },
-  "French": {
-   "total": 2349,
-   "omits_climate": 2059,
-   "omits_political": 1573
-  },
-  "English": {
-   "total": 1146,
-   "omits_climate": 805,
-   "omits_political": 599
+   "total": 2210,
+   "omits_climate": 1874,
+   "omits_political": 980
   },
   "Italian": {
-   "total": 254,
-   "omits_climate": 201,
-   "omits_political": 124
+   "total": 256,
+   "omits_climate": 203,
+   "omits_political": 126
+  },
+  "Spanish": {
+   "total": 2156,
+   "omits_climate": 1733,
+   "omits_political": 891
+  },
+  "French": {
+   "total": 2352,
+   "omits_climate": 2062,
+   "omits_political": 1576
+  },
+  "English": {
+   "total": 1147,
+   "omits_climate": 806,
+   "omits_political": 600
   },
   "German": {
    "total": 668,
    "omits_climate": 487,
    "omits_political": 387
-  },
-  "Spanish": {
-   "total": 2150,
-   "omits_climate": 1729,
-   "omits_political": 889
   }
  },
  "by_topic": {
   "wildfire": {
-   "total": 5428,
-   "omits_climate": 4589,
-   "omits_political": 2620
-  },
-  "heatwave": {
-   "total": 1656,
-   "omits_climate": 1041,
-   "omits_political": 1038
+   "total": 5446,
+   "omits_climate": 4607,
+   "omits_political": 2629
   },
   "floods": {
-   "total": 2263,
-   "omits_climate": 1782,
-   "omits_political": 1138
+   "total": 2270,
+   "omits_climate": 1787,
+   "omits_political": 1141
+  },
+  "heatwave": {
+   "total": 1658,
+   "omits_climate": 1042,
+   "omits_political": 1039
   },
   "excess_deaths": {
    "total": 127,
@@ -72,27 +72,27 @@
  "top_sources": [
   {
    "domain": "eldiario.es",
-   "total": 854,
-   "omits_climate": 670,
-   "omits_political": 237
+   "total": 857,
+   "omits_climate": 673,
+   "omits_political": 238
   },
   {
    "domain": "g1.globo.com",
-   "total": 697,
-   "omits_climate": 619,
-   "omits_political": 383
+   "total": 707,
+   "omits_climate": 629,
+   "omits_political": 387
   },
   {
    "domain": "leparisien.fr",
-   "total": 509,
-   "omits_climate": 507,
-   "omits_political": 501
+   "total": 510,
+   "omits_climate": 508,
+   "omits_political": 502
   },
   {
    "domain": "lemonde.fr",
-   "total": 466,
-   "omits_climate": 428,
-   "omits_political": 375
+   "total": 467,
+   "omits_climate": 429,
+   "omits_political": 376
   },
   {
    "domain": "rtp.pt",
@@ -108,8 +108,8 @@
   },
   {
    "domain": "20minutos.es",
-   "total": 372,
-   "omits_climate": 330,
+   "total": 374,
+   "omits_climate": 331,
    "omits_political": 185
   },
   {
@@ -126,21 +126,21 @@
   },
   {
    "domain": "lavanguardia.com",
-   "total": 327,
+   "total": 328,
    "omits_climate": 252,
-   "omits_political": 159
+   "omits_political": 160
   },
   {
    "domain": "observador.pt",
-   "total": 250,
-   "omits_climate": 233,
-   "omits_political": 80
+   "total": 251,
+   "omits_climate": 234,
+   "omits_political": 81
   },
   {
    "domain": "theguardian.com",
-   "total": 402,
-   "omits_climate": 210,
-   "omits_political": 121
+   "total": 403,
+   "omits_climate": 211,
+   "omits_political": 122
   },
   {
    "domain": "elpais.com",
@@ -174,8 +174,8 @@
   },
   {
    "domain": "folha.uol.com.br",
-   "total": 272,
-   "omits_climate": 143,
+   "total": 276,
+   "omits_climate": 146,
    "omits_political": 82
   },
   {
